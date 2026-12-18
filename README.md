@@ -10,9 +10,9 @@ I am a regular presenter at community events in the UK and Ireland (and the rest
 
 ## Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Time to update my Azure DevOps Pipeline Extensions to Node 24 and other engineering changes](https://blog.richardfennell.net/posts/time-to-update-azure-devops-pipelines/)
 - [Strange error with Earfun Air earbuds](https://blog.richardfennell.net/posts/strange-error-with-earfun-air-earbuds/)
 - [Adding SQL Permissions for an Azure Managed Identity](https://blog.richardfennell.net/posts/adding-sql-permissions-for-azure-managed-identity/)
 - [Why has my L-Twoo GRX Shifters stopped working and how do I fix them?](https://blog.richardfennell.net/posts/why-has-my-ltwoo-grx-stopped-working/)
 - [Fix for slow WIFI performance on Dell Latitude Laptop](https://blog.richardfennell.net/posts/-slow-be200-wifi-on-dell-laptop/)
-- [Unexpected error when using the wrong ADO build agent](https://blog.richardfennell.net/posts/unexpected-error-when-using-the-wrong-build-agent/)
 <!-- BLOG-POST-LIST:END -->
